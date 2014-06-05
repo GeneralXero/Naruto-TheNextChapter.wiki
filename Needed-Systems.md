@@ -15,3 +15,7 @@
  * `+Sheet/Help` short blurb on the above and their use.
 
 * `+Order` System
+ * Unique to the Room
+ * Stores People who have joined the RP
+ * Needs the ability to insert/remove people into the slots
+ * 
