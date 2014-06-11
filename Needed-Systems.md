@@ -23,3 +23,13 @@
  * Stores People who have joined the RP
  * Needs the ability to insert/remove people into the slots
  * 
+
+***
+
+* `Master Room Parent`
+ * EXITFORMAT
+ * NAMEFORMAT
+ * CONFORMAT
+
+* `Children Room Parents`
+ * DESCFORMAT
