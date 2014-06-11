@@ -26,3 +26,10 @@
 
 * `Children Room Parents`
  * DESCFORMAT
+
+***
+
+* `Builders Tools`
+ * `Room Maker` with Auto-Parenter
+ * `Exit Maker` with Auto-Aliases
+ * 'Exit Alias' Append aliases to Exits
