@@ -28,6 +28,12 @@
  * DESCFORMAT
 
 ***
+* `Exit Room Parent`
+ * SUCCESS ![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
+ * OSUCCESS ![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
+ * ODROP ![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
+
+***
 
 * `Builders Tools`
  * `+Build <Room Name>` Room Maker, Auto-sets room permissions ![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
