@@ -30,6 +30,10 @@
 ***
 
 * `Builders Tools`
- * `Room Maker` with Auto-Parenter
+ * `+Build <Room Name>` Room Maker, Auto-sets room permissions ![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
+ * `+Parent <Parent>` Set Current Room to Found Parent ![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
+ * `+Zone <Zone>` Set Current room to found Zone ![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
+ * `+Zones` Get a Rough List of all known Zone Objects ![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
+ * `+Parents` Get a rough list of all known Room Parent Objects ![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
  * `Exit Maker` with Auto-Aliases
  * `Exit Alias` Append aliases to Exits
