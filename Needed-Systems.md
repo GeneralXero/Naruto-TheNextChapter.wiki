@@ -46,3 +46,6 @@
  * `+Exits` Finds All Exits (Visible,Dark)
 
 * `Exit Listing: <Exit Name>(ID) [<Aliases>] Linked to <Linked Location>`
+
+***
+Thing/Player/Sheet/Skills Parents
