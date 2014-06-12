@@ -28,7 +28,7 @@
  * DESCFORMAT
 
 ***
-* `Exit Room Parent`
+* `Exit Parent`
  * SUCCESS ![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
  * OSUCCESS ![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
  * ODROP ![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
@@ -48,4 +48,16 @@
 * `Exit Listing: <Exit Name>(ID) [<Aliases>] Linked to <Linked Location>`
 
 ***
-Thing/Player/Sheet/Skills Parents
+Thing Parent
+
+***
+
+Player Parent
+
+***
+
+Sheet Parent
+
+***
+
+Skills Parent
