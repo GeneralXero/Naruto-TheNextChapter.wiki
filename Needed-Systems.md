@@ -37,3 +37,6 @@
  * `+Parents` Get a rough list of all known Room Parent Objects ![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
  * `Exit Maker` with Auto-Aliases
  * `Exit Alias` Append aliases to Exits
+ * `+Exits` Finds All Exits (Visible,Dark)
+
+* `Exit Listing: <Exit Name>(ID) [<Aliases>] Linked to <Linked Location>`
