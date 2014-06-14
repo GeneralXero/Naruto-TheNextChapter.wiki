@@ -19,6 +19,19 @@
 
 ***
 
+Header Formats
+
+* <[Exit]>
+
+* <[Combat]>
+
+* <[RP]>
+
+* <[Game]>
+
+
+***
+
 * `Master Room Parent`
  * EXITFORMAT
  * NAMEFORMAT
