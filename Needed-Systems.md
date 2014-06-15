@@ -33,8 +33,8 @@ Header Formats
 ***
 
 * `Master Room Parent`
- * EXITFORMAT
- * NAMEFORMAT
+ * EXITFORMAT ![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
+ * NAMEFORMAT ![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
  * CONFORMAT
 
 * `Children Room Parents`
