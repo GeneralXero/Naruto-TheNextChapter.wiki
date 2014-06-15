@@ -1,7 +1,7 @@
 Minor Villages include:
--Hot springs/Bath house
--Restaurant/Bar
--Famous Landmark(s)
+Hot springs/Bath house
+Restaurant/Bar
+Famous Landmark(s)
 
 Major Villages include:
 -Everything Above
