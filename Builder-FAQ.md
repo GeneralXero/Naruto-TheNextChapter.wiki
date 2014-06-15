@@ -2,6 +2,7 @@
  * Hot springs/Bath house
  * Restaurant/Bar
  * Famous Landmark(s)
+ * Marketplace/Bazaar
 
 * Major Villages include:
  * Everything Above
