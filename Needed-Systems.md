@@ -54,9 +54,9 @@ Header Formats
  * `+Zone <Zone>` Set Current room to found Zone ![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
  * `+Zones` Get a Rough List of all known Zone Objects ![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
  * `+Parents` Get a rough list of all known Room Parent Objects ![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
- * `Exit Maker` with Auto-Aliases
+ * `Exit Maker` with Auto-Aliases ![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
  * `Exit Alias` Append aliases to Exits
- * `+Exits` Finds All Exits (Visible,Dark)
+ * `+Exits` Finds All Exits (Visible,Dark) ![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
 
 * `Exit Listing: <Exit Name>(ID) [<Aliases>] Linked to <Linked Location>`
 
