@@ -29,7 +29,7 @@ Header Formats
 
 * <[Game]> ![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
 
-* <Builder> ![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
+* <[Builder]> ![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
 
 ***
 
