@@ -21,14 +21,15 @@
 
 Header Formats
 
-* <[Exit]>
+* <[Exit]> ![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
 
-* <[Combat]>
+* <[Combat]>![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
 
-* <[RP]>
+* <[RP]> ![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
 
-* <[Game]>
+* <[Game]> ![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
 
+* <Builder> ![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
 
 ***
 
@@ -48,7 +49,7 @@ Header Formats
 
 ***
 
-* `Builders Tools`
+* `Builders Tools` ![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
  * `+Build <Room Name>` Room Maker, Auto-sets room permissions ![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
  * `+Parent <Parent>` Set Current Room to Found Parent ![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
  * `+Zone <Zone>` Set Current room to found Zone ![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
