@@ -4,4 +4,8 @@
 * +who
 * [+]finger
 * [+]Beep (Alert?, Notice?)
+ * Beep Anyone who isn't set @away or @idle
+ * People with proper idles set will send back their idle reason to the beeper
+ * Character object store last beeped by who and when.
+  * Do not allow any more than 1 beep per 3 minutes
 * watch![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
