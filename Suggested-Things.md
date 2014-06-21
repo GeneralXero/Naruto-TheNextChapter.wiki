@@ -1,6 +1,7 @@
 * idle command: idle (to clear) and idle <msg> (to set)
 * multi-descer
 * +where
+ * Who, Where, Zone [IdleTime], In-RP
 * +who
 * [+]finger
 * [+]Beep (Alert?, Notice?)
