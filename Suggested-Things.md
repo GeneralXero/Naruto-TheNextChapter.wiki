@@ -1,6 +1,6 @@
 * idle command: idle (to clear) and idle <msg> (to set)
 * multi-descer
-* +where
+* +where![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
  * Who, Where, Zone [IdleTime], In-RP
 * +who
 * [+]finger
