@@ -11,4 +11,4 @@
   * Do not allow any more than 1 beep per 3 minutes
 * watch![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
  * -watch/beep [on/off]
-  * Beep when Player Connects
+   * Beep when Player Connects
