@@ -75,3 +75,18 @@ Sheet Parent
 ***
 
 Skills Parent
+* Name
+* Rank
+* Type
+* Effects
+ * Stats
+   * Mind
+   * Body
+   * Spirit
+   * Tai
+   * Nin
+   * Gen
+ * Vitals
+   * HP
+   * Chakra-Regen
+   * Stamina-Regen
