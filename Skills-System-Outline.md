@@ -11,7 +11,6 @@ Skills Parent
 * Element
 * HitDice
 * DamDice
-
 * Effects
 
 1. Mind
