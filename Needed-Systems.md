@@ -82,6 +82,9 @@ Skills Parent
 * Stamina Cost
 * Chakra Cost
 * XP Cost
+* Element
+* HitDice
+* DamDice
 
 * Effects
 
