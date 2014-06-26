@@ -11,6 +11,7 @@ Skills Parent
 * Element: 0-5 [Wind,Water,Fire,Earth,Lightning,Chakra]
 * HitDice: 1d20 + Melee + Rank
 * DamDice: 3d4 + Body + Rank
+* DR: 1d5 or Static
 * Effects
 
 1. Mind: [-+]
