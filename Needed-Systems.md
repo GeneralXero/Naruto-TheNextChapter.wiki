@@ -81,6 +81,7 @@ Sheet Parent
   * `-sheet/skills`![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
   * `-sheet/share <name>`
   * `-sheet/view <name>` (admin-only command)
+* Things listed under skills\`\<attack/defense/transformation\> with the Mastery under skills\`\<attack/defense/transformation\>\`\<dbref # of skill\>
 
 ***
 
