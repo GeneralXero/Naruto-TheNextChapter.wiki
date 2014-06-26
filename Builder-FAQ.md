@@ -9,3 +9,12 @@
  * Kage Building
  * Training Center(s)
  * Shinobi School
+
+* CharGen
+ * Welcome Room
+ * Rules Room
+ * Village Room
+ * Clan Room
+ * Stats Room
+ * Background Room
+ * Orientation Room
