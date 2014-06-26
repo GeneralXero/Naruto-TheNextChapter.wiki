@@ -18,3 +18,4 @@
  * Stats Room
  * Background Room
  * Orientation Room
+ * Ninja Registration Room
