@@ -3,7 +3,7 @@
 Skills Parent
 * Name
 * Rank: 0-5 [E,D,C,B,A,S]
-* Type: 0-3 [Attack,Defense,Transform,Heal]
+* Type: 0-4 [Attack,Defense,Transform,Heal,Other]
 * Duration: 0-99 [rounds]
 * Stamina Cost: 1-10
 * Chakra Cost: 1-10
