@@ -4,7 +4,7 @@
  * Who, Where, Zone [IdleTime], In-RP
 * -who
 * [-]finger
-* [-]Beep (Alert?, Notice?)
+* [-]Beep (Alert?, Notice?)![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
  * Beep Anyone who isn't set @away or @idle
  * People with proper idles set will send back their idle reason to the beeper
  * Character object store last beeped by who and when.
