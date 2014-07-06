@@ -12,6 +12,7 @@ Skills Parent
 * HitDice: 1d20 + Melee + Rank
 * DamDice: 3d4 + Body + Rank
 * DR: 1d5 or Static
+* Drain or Absorb: xd6 or Static
 * Effects
 
 1. Mind: [-+]
