@@ -67,6 +67,9 @@ Thing Parent
 ***
 
 Player Parent
+ * Sheet Reference
+ * Clan Reference
+ * Page Output Format
 
 ***
 
