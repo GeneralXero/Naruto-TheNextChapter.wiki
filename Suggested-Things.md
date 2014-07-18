@@ -12,3 +12,6 @@
 * watch![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
  * -watch/beep [on/off]
    * Beep when Player Connects
+* Menu and Headers
+ * List Headers and Menus
+ * Add/Edit
