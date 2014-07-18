@@ -81,6 +81,12 @@ Sheet Parent
   * `-sheet/skills`![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
   * `-sheet/share <name>`![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
   * `-sheet/view <name>` (admin-only command)![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
-* Things listed under skills\`\<attack/defense/transformation\> with the Mastery under skills\`\<attack/defense/transformation\>\`\<dbref # of skill\>
+
+*Clan Parent
+ * Clan-Name
+ * Origin
+ * URL
+ * Source
+ * CreatedBy
 
 ***
