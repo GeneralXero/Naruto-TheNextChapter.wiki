@@ -3,6 +3,8 @@
  * Restaurant/Bar
  * Famous Landmark(s)
  * Marketplace/Bazaar
+ * Shrine/Temple
+ * Magistrate's Office/Police
 
 * Major Villages include:
  * Everything Above
