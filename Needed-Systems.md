@@ -16,6 +16,8 @@
  * Stores People who have joined the RP
  * Needs the ability to insert/remove people into the slots
  * Rp-Modes: Free, Spar, PVE, PVP
+ * Store Pending Skills
+ * Store Pending Effects
 
 ***
 
