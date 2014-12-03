@@ -3,7 +3,7 @@
 * -where![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
  * Who, Where, Zone [IdleTime], In-RP
 * -who
-* [-]finger
+* [-]finger![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
 * [-]Beep (Alert?, Notice?)![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
  * Beep Anyone who isn't set @away or @idle
  * People with proper idles set will send back their idle reason to the beeper
