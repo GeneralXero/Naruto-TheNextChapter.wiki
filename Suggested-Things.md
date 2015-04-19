@@ -1,8 +1,8 @@
-* idle command: idle (to clear) and idle <msg> (to set)
+* idle command: idle (to clear) and idle <msg> (to set) ![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
 * multi-descer
 * -where![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
- * Who, Where, Zone [IdleTime], In-RP
-* -who
+ * Who, Where, Zone [IdleTime], In-RP 
+* -who![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
 * [-]finger![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
 * [-]Beep (Alert?, Notice?)![Done!](https://dl.dropboxusercontent.com/u/45797795/Job%20Well%20Done.jpg)
  * Beep Anyone who isn't set @away or @idle
