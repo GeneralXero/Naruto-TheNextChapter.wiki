@@ -4,13 +4,13 @@
  * Famous Landmark(s)
  * Marketplace/Bazaar
  * Shrine/Temple
- * Magistrate's Office/Police
 
 * Major Villages include:
  * Everything Above
  * Kage Building
  * Training Center(s)
  * Shinobi School
+ * Magistrate's Office/Police
 
 * CharGen
  * Welcome Room
